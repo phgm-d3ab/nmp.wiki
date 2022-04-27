@@ -127,7 +127,7 @@ responder_key = hash_keyed(state2, dh(ephemeral, remote_ephemeral))
 initiator_key = hash_keyed(state2, responders_key)
 ```
 
-### Initiator: processing response
+#### Processing response
 Header of a response has an ephemeral key which is what initiator wants to compute state2:
 
 ```
