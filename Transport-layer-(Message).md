@@ -1,3 +1,5 @@
+Outdated in [9605e37](https://github.com/phgm-d3ab/nmp/commit/9605e37eecc8332de1ec8964fd29d9072027ee25)
+
 This system manages encapsulated payload. Each packet can consist of up to 32 different messages, each message has its own 4-byte header. Payload is zero padded so that it's total length is a multiple of 16.
 
 #### Message
