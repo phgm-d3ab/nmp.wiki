@@ -40,7 +40,7 @@ ACK itself is defined as follows:
 struct
 {
 	u16 ack;
-	u16 pad;
+	u16 pad[3];
 	u64 mask;
 };
 ```
